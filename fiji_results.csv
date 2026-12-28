@@ -1,17 +1,17 @@
 image,    condition, metric,    value
-IHC_NEG_01   tif   Negative     6,389
-IHC_NEG_02   tif   Negative     9,276
-IHC_NEG_03   tif   Negative     13,585
-IHC_POS_01   tif   Positive     50,15
-IHC_POS_02   tif   Positive     52,563
-IHC_POS_03   tif   Positive     50,622
-IHC_TRT_01   tif   Treated      29,811
-IHC_TRT_02   tif   Treated      37,047
-IHC_TRT_03   tif   Treated      37,556
-IF_NEG_01    tif   Negative     1,578
-IF_POS_01    tif   Positive     64,045
-IF_TRT_01    tif   Treated      28,813
-VIAB_AFTER   tif   After      ,live_count,
-VIAB_AFTER   tif   After      ,dead_count,
-VIAB_BEFORE  tif   Before     ,live_count,
-VIAB_BEFORE  tif   Before     ,dead_count,
+IHC_NEG_01 ,  tif ,  Negative    ; 6,389
+IHC_NEG_02 ,  tif ,  Negative    ; 9,276
+IHC_NEG_03 ,  tif ,  Negative    ; 13,585
+IHC_POS_01 ,  tif ,  Positive    ; 50,15
+IHC_POS_02 ,  tif ,  Positive     ;52,563
+IHC_POS_03 ,  tif ,  Positive    ; 50,622
+IHC_TRT_01 ,  tif ,  Treated     ; 29,811
+IHC_TRT_02 ,  tif ,  Treated     ; 35,047
+IHC_TRT_03 ,  tif ,   Treated      ;37,556
+IF_NEG_01 ,   tif ,  Negative     ; 1,578
+IF_POS_01 ,   tif ,  Positive     ;64,045;
+IF_TRT_01 ,   tif ,  Treated      ;28,813;
+VIAB_AFTER ,  tif ,  After      ;live_count;
+VIAB_AFTER ,  tif ,  After      ;dead_count;
+VIAB_BEFORE , tif ,  Before     ;live_count;
+VIAB_BEFORE , tif ,  Before     ;dead_count;
