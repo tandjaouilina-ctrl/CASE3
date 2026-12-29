@@ -12,3 +12,6 @@ Dépôt collaboratif dédié à l'audit des images d'immunohistochimie (IHC), d'
 - `results/` : tableaux, captures/contours de comptages et données nettoyées (`measurements_clean.csv`).
 - Images `.tif` : les fichiers `.tif` ne s'affichent pas dans l'aperçu web GitHub (comportement normal). Les télécharger pour les ouvrir dans **Fiji / ImageJ**.
 - **Confidentialité** : dépôt privé ; aucun fichier sensible (`INTERNAL_NOTE.txt`, identifiants personnels) n'est inclus.
+
+
+IMPORTANT. JE NAI PAS PU FUSIONER LA BRACHE BRANCHE_ANIA DUE A UN PROBLEME INCONNU. CONSULTEZ LA BRANCHE S IL VOUS PLAIT
