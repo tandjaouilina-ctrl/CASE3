@@ -1,0 +1,30 @@
+Logiciel : Fiji, ImageJ 2.18.0 / 1.54p, Java 21 (64-bit)
+Images : VIAB_BEFORE.tif et VIAB_AFTER.tif (710x1086 pixels, RGB)
+Étape 1 : Image > Duplicate
+Étape 2 : Image > Color > Split Channels
+Canal vert = cellules vivantes ; canal rouge = cellules mortes
+
+BEFORE, canal vert : Threshold Default, Dark background, 78-255
+
+BEFORE, canal rouge : Threshold Default, Dark background, 75-255
+Choix : mêmes seuils pour AFTER (vert 78-255, rouge 75-255)
+
+Analyze Particles : 500-Infinity, circularité 0-1, bords inclus, Include holes
+BEFORE vert, sans Watershed : 49
+
+BEFORE vivantes : sans Watershed 49 ; avec Watershed 68
+Correction visuelle : -2 (objets 8/10 et 13/14 sur-segmentés)
++1 (cellule peu intense entre 59 et 66, perdue au seuillage)
+Valeur retenue : live_count = 67
+
+BEFORE mortes : dead_count = 5
+
+AFTER vivantes : sans Watershed 29, avec Watershed 28 (une cellule peu intense perdue). Retenu : 29
+AFTER mortes : automatique 30 ; -1 (9/10 sur-segmentés), +1 (cellule peu intense non détectée). Retenu : 30
+
+Contrôle qualité (34 lignes brutes → 30 retenues)
+- 2 doublons exacts supprimés (Northbridge IHC_NEG_01, Westhaven IHC_NEG_02).
+- 1 valeur manquante retirée (Northbridge IHC_NEG_02), sans imputation.
+- 1 valeur impossible retirée (Westhaven IHC_TRT_03 = 140 %).
+- Conséquence : n = 2 au lieu de 3 pour le négatif Northbridge et le traité Westhaven.
+- Réserve : le mean_red de Westhaven est calculé sur une image binarisée ; il ne mesure pas l'intensité et n'est pas comparable aux autres.

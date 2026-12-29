@@ -11,7 +11,7 @@ IHC_TRT_03.tif,Treated,dab_area_pct,
 IF_NEG_01.tif,Negative,mean_red,
 IF_POS_01.tif,Positive,mean_red,
 IF_TRT_01.tif,Treated,mean_red,
-VIAB_AFTER.tif,After,live_count,
-VIAB_AFTER.tif,After,dead_count,
-VIAB_BEFORE.tif,Before,live_count,
-VIAB_BEFORE.tif,Before,dead_count,
+VIAB_AFTER.tif,After,live_count,29
+VIAB_AFTER.tif,After,dead_count,30
+VIAB_BEFORE.tif,Before,live_count,67
+VIAB_BEFORE.tif,Before,dead_count,5
